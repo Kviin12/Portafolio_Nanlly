@@ -156,8 +156,8 @@
         <a href="#inicio" class="whitespace-nowrap text-sm tracking-wide text-editorial-suave hover:text-editorial-texto transition-colors">Inicio</a>
         <a href="#sobre-mi" class="whitespace-nowrap text-sm tracking-wide text-editorial-suave hover:text-editorial-texto transition-colors">Sobre mí</a>
         <a href="#portafolio" class="whitespace-nowrap text-sm tracking-wide text-editorial-suave hover:text-editorial-texto transition-colors">Portafolio</a>
-        <a href="#marcas" class="whitespace-nowrap text-sm tracking-wide text-editorial-suave hover:text-editorial-texto transition-colors">Marcas</a>
-        <a href="#tarifas" class="whitespace-nowrap text-sm tracking-wide text-editorial-suave hover:text-editorial-texto transition-colors">Tarifas</a>
+        <a href="#marcas" class="hidden whitespace-nowrap text-sm tracking-wide text-editorial-suave hover:text-editorial-texto transition-colors">Marcas</a>
+        <a href="#tarifas" class="hidden whitespace-nowrap text-sm tracking-wide text-editorial-suave hover:text-editorial-texto transition-colors">Tarifas</a>
       </nav>
 
       <!-- Derecha: Botón Contacto + Botón hamburguesa (móvil) -->
@@ -189,8 +189,8 @@
         <a href="#inicio" class="mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-editorial-texto hover:bg-editorial-rosa transition-colors">Inicio</a>
         <a href="#sobre-mi" class="mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-editorial-texto hover:bg-editorial-rosa transition-colors">Sobre mí</a>
         <a href="#portafolio" class="mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-editorial-texto hover:bg-editorial-rosa transition-colors">Portafolio</a>
-        <a href="#marcas" class="mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-editorial-texto hover:bg-editorial-rosa transition-colors">Marcas</a>
-        <a href="#tarifas" class="mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-editorial-texto hover:bg-editorial-rosa transition-colors">Tarifas</a>
+        <a href="#marcas" class="hidden mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-editorial-texto hover:bg-editorial-rosa transition-colors">Marcas</a>
+        <a href="#tarifas" class="hidden mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-editorial-texto hover:bg-editorial-rosa transition-colors">Tarifas</a>
         <a href="#contacto" class="mobile-link mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-center bg-editorial-texto text-editorial-crema hover:bg-editorial-acentoOscuro transition-colors">Contacto</a>
       </div>
     </nav>
@@ -234,13 +234,15 @@
                 <span id="heroTiktokHandle">@miluvibes.ugc</span>
               </a>
 
-              <a id="heroEmailLink" href="mailto:Miluvibesugc@gmail.com"
-                aria-label="Enviar correo a Miluvibesugc"
-                class="w-10 h-10 rounded-full bg-white border border-editorial-borde text-editorial-texto flex items-center justify-center hover:bg-editorial-lavanda transition-colors">
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <a id="heroEmailLink" href="https://mail.google.com/mail/?view=cm&fs=1&to=Miluvibesugc@gmail.com&su=Colaboraci%C3%B3n%20UGC%20con%20Miluvibesugc"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="Redactar correo a Miluvibesugc"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-white border border-editorial-borde text-editorial-texto text-xs sm:text-sm font-medium hover:bg-editorial-lavanda transition-colors">
+                <svg class="w-4 h-4 text-editorial-acentoOscuro shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                   <path d="m22 7-10 6L2 7"></path>
                 </svg>
+                <span id="heroEmailLabel">miluvibesugc@</span>
               </a>
             </div>
           </div>
@@ -356,9 +358,9 @@
     </section>
 
     <!-- =================================================================
-         4. MARCAS CON LAS QUE HE TRABAJADO
+         4. MARCAS CON LAS QUE HE TRABAJADO (Oculta temporalmente con "hidden")
          ================================================================= -->
-    <section id="marcas" class="bg-editorial-arena/70 py-20 sm:py-24 border-b border-editorial-borde/70">
+    <section id="marcas" class="hidden bg-editorial-arena/70 py-20 sm:py-24 border-b border-editorial-borde/70">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 revelar">
         <div class="text-center mb-12 flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1">
           <span class="font-script text-5xl sm:text-6xl text-editorial-texto leading-none">marcas</span>
@@ -384,9 +386,9 @@
     </section>
 
     <!-- =================================================================
-         5. SECCIÓN TARIFAS
+         5. SECCIÓN TARIFAS (Oculta temporalmente con "hidden")
          ================================================================= -->
-    <section id="tarifas" class="bg-editorial-crema py-20 sm:py-24 border-b border-editorial-borde/70">
+    <section id="tarifas" class="hidden bg-editorial-crema py-20 sm:py-24 border-b border-editorial-borde/70">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 revelar">
         <div class="border-b border-editorial-borde pb-5 mb-12 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
           <h2 class="font-serif text-5xl sm:text-6xl tracking-[0.1em] uppercase text-editorial-texto leading-none">
@@ -531,7 +533,7 @@
     </section>
 
     <!-- =================================================================
-         8. FORMULARIO DE CONTACTO (Correo + WhatsApp + Resumen copiable)
+         8. FORMULARIO DE CONTACTO (Gmail redactar + WhatsApp + Resumen copiable)
          ================================================================= -->
     <section id="contacto" class="bg-editorial-rosa/50 py-20 sm:py-24">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 revelar">
@@ -640,7 +642,8 @@
       <span class="hidden sm:inline text-xs font-medium tracking-wide">WhatsApp</span>
     </a>
 
-    <a id="floatGmailLink" href="mailto:Miluvibesugc@gmail.com"
+    <a id="floatGmailLink" href="https://mail.google.com/mail/?view=cm&fs=1&to=Miluvibesugc@gmail.com&su=Colaboraci%C3%B3n%20UGC%20con%20Miluvibesugc"
+      target="_blank" rel="noopener noreferrer"
       aria-label="Escribir por Gmail"
       title="Escribir por Gmail"
       class="flex items-center gap-2 bg-white hover:bg-editorial-rosa text-editorial-texto px-3.5 py-2.5 rounded-full shadow-flotante border border-editorial-borde transition-transform hover:scale-105">
@@ -685,13 +688,11 @@
        ================================================================= -->
   <script>
     /**
-     * =================================================================
-     *  CONFIG — ¡AQUÍ ES DONDE DEBES PONER TUS DATOS, FOTOS Y VIDEOS!
-     * =================================================================
-     *  Carpeta en GitHub: "video" (al lado de index.html).
-     *  En cada video:
-     *    - videoUrl: ruta local dentro de "video/" (ej. 'video/cine.mp4')
-     *    - tiktokUrl: enlace exacto de ese video en TikTok (likes/comentarios)
+     * CONFIG — ¡AQUÍ ES DONDE DEBES PONER TUS DATOS, FOTOS Y VIDEOS!
+     * Carpeta en GitHub: "videos" (al lado de index.html).
+     * En cada video:
+     *   - videoUrl: ruta local dentro de "videos/" (ej. 'videos/cine.mp4')
+     *   - tiktokUrl: enlace exacto de ese video en TikTok (likes/comentarios)
      */
     const CONFIG = {
       email: 'Miluvibesugc@gmail.com',
@@ -763,6 +764,9 @@
     };
 
     // Aplicar automáticamente los datos de CONFIG a toda la página
+    const defaultSubject = 'Colaboración UGC con Miluvibesugc';
+    const heroGmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONFIG.email)}&su=${encodeURIComponent(defaultSubject)}`;
+
     document.getElementById('year').textContent = new Date().getFullYear();
     document.getElementById('heroProfileImg').src = CONFIG.heroImage;
     document.getElementById('aboutEditorialImg').src = CONFIG.aboutImage;
@@ -770,10 +774,12 @@
     document.getElementById('heroTiktokHandle').textContent = CONFIG.tiktokHandle;
     document.getElementById('footerTiktokLink').href = CONFIG.tiktokUrl;
     document.getElementById('footerTiktokLink').textContent = CONFIG.tiktokHandle;
-    document.getElementById('heroEmailLink').href = `mailto:${CONFIG.email}`;
+
+    document.getElementById('heroEmailLink').href = heroGmailUrl;
+    document.getElementById('heroEmailLabel').textContent = `${CONFIG.email.split('@')[0]}@`.toLowerCase();
     document.getElementById('footerEmailLink').href = `mailto:${CONFIG.email}`;
     document.getElementById('footerEmailLink').textContent = CONFIG.email;
-    document.getElementById('floatGmailLink').href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('Colaboración UGC con Miluvibesugc')}`;
+    document.getElementById('floatGmailLink').href = heroGmailUrl;
     document.getElementById('floatWhatsappLink').href = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent('Hola Miluvibesugc, me interesa colaborar contigo.')}`;
 
     // Menú hamburguesa móvil
@@ -916,7 +922,7 @@
     }, { threshold: 0.1 });
     document.querySelectorAll('.revelar').forEach((el) => observer.observe(el));
 
-    // Formulario de contacto: Correo, WhatsApp y copia de resumen
+    // Formulario de contacto: Gmail redactar, WhatsApp y copia de resumen
     const contactForm = document.getElementById('contactForm');
     const contactFeedback = document.getElementById('contactFeedback');
     const feedbackText = document.getElementById('feedbackText');
@@ -941,10 +947,16 @@
       if (!datos) return;
 
       summaryBox.textContent = datos.resumen;
-      feedbackText.textContent = `¡Listo! Se preparó tu mensaje para ${CONFIG.email}.`;
+      feedbackText.textContent = `¡Listo! Se abrió Gmail para enviar a ${CONFIG.email}.`;
       contactFeedback.classList.remove('hidden');
 
-      window.location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(datos.asunto)}&body=${encodeURIComponent(datos.resumen)}`;
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONFIG.email)}&su=${encodeURIComponent(datos.asunto)}&body=${encodeURIComponent(datos.resumen)}`;
+      const opened = window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+
+      // Respaldo si el navegador bloquea ventanas emergentes
+      if (!opened) {
+        window.location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(datos.asunto)}&body=${encodeURIComponent(datos.resumen)}`;
+      }
     });
 
     document.getElementById('sendWhatsappBtn').addEventListener('click', () => {
